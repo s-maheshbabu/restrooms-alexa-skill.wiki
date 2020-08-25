@@ -1,4 +1,4 @@
-### What information do the Skills obtain and how is it used?
+# What information do the Skills obtain and how is it used?
 We collect either your postal code and ISO 3166-1 alpha-2 country code or your latitude and longitude as provided by your device in order to search for restrooms near you. This information is only gathered if you have granted the skill permissions to use your location in the Alexa app.
 
 In addition, the Skill may collect certain information automatically, including, but not limited to, the type of Devices you use, your Device unique IDs, your Device operating system, and information about the way you use the Skills.
